@@ -14,10 +14,13 @@ Explicit covers are given showing
 together with an 8-point cover of the 10×10 grid
 (`witness798_m10_t8.json`, reproducing the known t(10)=8 upper bound).
 
-No exact value t(11) or t(12) is claimed: the located lower bound is
-t(11) ≥ t(10) = 8 by monotonicity, and searches for 8- or 9-point
-covers of the 11×11 grid (heuristic, MILP, SAT, MaxSAT) were
-inconclusive at packaging time.
+No exact value t(11) or t(12) is claimed. Correction (2026-12-27,
+after the Erdős Problem a Day review zmc93j): an earlier version
+asserted t(11) ≥ t(10) = 8 "by monotonicity"; that does not follow,
+because a cover of the bigger grid can use points outside the
+smaller one, so no such lower bound is claimed here. Searches for
+8- or 9-point covers of the 11×11 grid (heuristic, MILP, SAT,
+MaxSAT) were inconclusive at packaging time.
 
 ## Prior work (declared honestly)
 
